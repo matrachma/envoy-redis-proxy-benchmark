@@ -1,0 +1,4 @@
+big_value.txt
+.DS_Store
+vendor/
+node_modules/
